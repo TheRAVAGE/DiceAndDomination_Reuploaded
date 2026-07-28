@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b44452d7c156c084c8831f47df0b1a9f, type: 3}
+  m_Name: Crown
+  m_EditorClassIdentifier: 
+  typeName: Crown
+  mesh: {fileID: 4300000, guid: f75ade985d403494a9d0ed86ededf82e, type: 3}
+  height: 0

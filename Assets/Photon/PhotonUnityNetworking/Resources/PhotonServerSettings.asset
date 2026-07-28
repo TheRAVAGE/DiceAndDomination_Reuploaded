@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f3758f8f58fdef43803eb9be1df0608, type: 3}
+  m_Name: PhotonServerSettings
+  m_EditorClassIdentifier: 
+  AppSettings:
+    AppIdRealtime: 939d85d3-279b-4372-a842-47787c2e209d
+    AppIdFusion: 
+    AppIdChat: 
+    AppIdVoice: 
+    AppVersion: 
+    UseNameServer: 1
+    FixedRegion: eu
+    Server: 
+    Port: 0
+    ProxyServer: 
+    Protocol: 0
+    EnableProtocolFallback: 1
+    AuthMode: 0
+    EnableLobbyStatistics: 0
+    NetworkLogging: 1
+  DevRegion: eu
+  PunLogging: 0
+  EnableSupportLogger: 0
+  RunInBackground: 1
+  StartInOfflineMode: 0
+  RpcList:
+  - ClickRpc
+  - DestroyRpc
+  - DestroySpaceship
+  - Fire
+  - RespawnSpaceship
+  - SwitchToArenaMode
+  - SwitchToBoardMode
+  - RpcMovePlayer
+  - SyncReset
+  - SyncRoll
+  - SyncTurn
+  - RPC_SetNextTurn
+  - RPC_SetTurn
+  - StartTimer
+  - RPC_AssignOwner
+  - RPC_PayPlayer
+  - RPC_SetArenaPosition
+  - SetArenaPosition
+  - RPC_SwitchToArenaGlobal
+  - SwitchModeRPC
+  - RPC_Die
+  - RPC_RequestEndBattle
+  - RPC_ApplyPowerUp
+  - UpdateUIAfterBattle
+  - SetCanvasButtonActive
+  - DestroySelf
+  - TakeDamage
+  - SetHealth
+  - RPC_SetHealth
+  - RPC_DestroySelf
+  - RPC_ProjectileDestroySelf
+  - RPC_GunDestroy
+  - RPC_DestroyGun
+  - RPC_TakeDamage
+  - RPC_SetObjectActive
+  - RPC_PlayMoveSound
+  - RPC_PlayTilePurchaseSound
+  - ApplySlow
+  - RPC_ApplySlow
+  - RPC_PlayCoinAnimation
+  - RPC_PlayMoneyPopup
+  - RPC_SpawnDestroyEffect
+  - RPC_PlayShootSound
+  - RPC_PlayCashSound
+  - RPC_PlayHitEffect
+  - RPC_Launch
+  - RPC_SpawnImpactFX
+  - RPC_ApplyKnockback
+  - RPC_ShowBattleStart
+  - RPC_RequestStartBattle
+  - RPC_NotifyDeath
+  - RPC_ShowBattleWinner
+  DisableAutoOpenWizard: 1
+  ShowSettings: 1
+  DevRegionSetOnce: 1

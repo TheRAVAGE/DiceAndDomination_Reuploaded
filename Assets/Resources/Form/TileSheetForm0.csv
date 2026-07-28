@@ -1,0 +1,28 @@
+Number,Color,TileName,BuyingPrice,Rent,RentWithSet,NoRequiredToCreateASet,SellingPrice,Description,Powerup,EffectOfPowerup
+1,00ff7f,Tiny Taj Town,100,50,125,3,60,"""Not as grand, but at least it’s yours.""",Speed Boost,Increase speed
+2,00ff7f,Pyramid of Poor Life Choices,150,70,175,3,90,"""Built on bad decisions.""",Speed Boost,Increase speed
+3,00ff7f,Little Great Wall,200,80,200,3,120,"""It’s… kinda defensive.""",Speed Boost,Increase speed
+4,00bfff,Santorini but Soggy,250,90,225,3,150,"""Beautiful, but always slightly underwater.""",Damage Reduction,Take 30% less damage in battle
+5,00bfff,Maldives on a Budget,300,100,250,3,180,"""The ocean view is mostly seaweed.""",Damage Reduction,Take 30% less damage in battle
+6,00bfff,Niagara Nope Falls,350,120,300,3,210,"""The water pressure is weak, just like your wallet.""",Damage Reduction,Take 30% less damage in battle
+7,a020f0,Dubai Discount District,400,150,375,3,240,"""Everything looks rich… until you check your bank.""",Damage Boost,Deal 30% extra damage in battle
+8,a020f0,Bali Bazaar,500,180,450,3,300,"""Where haggling is a survival skill.""",Damage Boost,Deal 30% extra damage in battle
+9,a020f0,The Grand Bazaar Blunder,600,250,625,3,360,"""You came for one thing, left with ten.""",Damage Boost,Deal 30% extra damage in battle
+10,ff7f00,Macho Machu Picchu,450,170,425,3,270,"""Only the strongest survive the stairs.""",Health Regen,Heal 30% of your health
+11,ff7f00,Gladiator’s Gas Station,750,320,800,3,450,"""Fill up before your next fight.""",Health Regen,Heal 30% of your health
+12,ff7f00,Viking Vegas,800,350,875,3,480,"""What happens here… usually involves axes.""",Health Regen,Heal 30% of your health
+13,ff1493,The Royal Broke Bridge,550,200,500,3,330,"""Even kings can’t afford the tolls.""",Speed Boost,Increase speed
+14,ff1493,Château Overdraft,600,250,625,3,360,"""Fancy on the outside, financially ruined inside.""",Speed Boost,Increase speed
+15,ff1493,Sphinx’s Secret Debt,1000,450,1125,3,600,"""Riddle me this: where did all my gold go?""",Speed Boost,Increase speed
+16,ffd700,Leaning Tower of Late Rent,950,420,1050,3,570,"""Bills keep stacking, just like the floors.""",Damage Reduction,Take 30% less damage in battle
+17,ffd700,The Hidden Kingdom of Fees,1200,550,1375,3,720,"""Every step costs extra.""",Damage Reduction,Take 30% less damage in battle
+18,ffd700,Forbidden-ish City,1500,600,1500,3,900,"""Not actually forbidden, just expensive.""",Damage Reduction,Take 30% less damage in battle
+19,cd853f,Tokyo Traffic Jam,1700,680,1700,4,1020,"""The only thing moving is your stress level.""",Damage Boost,Deal 50% extra damage
+20,cd853f,Mount Everest of Debt,1800,700,1750,4,1080,"""The higher you go, the worse it gets.""",Health Regen,Heal 50% of your health
+21,cd853f,The Louvre but Empty,1900,750,1875,4,1140,"""Everything valuable was sold to pay rent.""",Damage Reduction,Take 50% less damage
+22,cd853f,The Sahara Tollway,2000,800,2000,4,1200,"""You thought sand was free? Think again""",Speed Boost,Increase speed
+23,ff69b4,Golden Pyramids of Bankruptcy,2200,850,2125,5,1320,"""A symbol of wealth… that you don’t have.""",Damage Boost,Deal double damage
+24,ff69b4,The Kremlin’s Last Coin,2300,900,2250,5,1380,"""One wrong move, and it’s all over.""",Damage Reduction,Take 70% less damage
+25,ff69b4,The Buckingham Bill Collector,2400,950,2375,5,1440,"""Royalty comes at a price.""",Health Regen,Heal 75% of health
+26,ff69b4,Statue of Endless Taxes,2500,1000,2500,5,1500,"""Freedom isn’t free, actually""",Speed Boost,Increase speed
+27,ff69b4,The Final Castle of Regret,2500,1000,2500,5,1500,"""Welcome home. You can’t afford it.""",God Mode,Immune to damage

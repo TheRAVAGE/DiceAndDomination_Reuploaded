@@ -1,0 +1,28 @@
+Number,Color,TileName,BuyingPrice,Rent,RentWithSet,NoRequiredToCreateASet,SellingPrice,Description,ColorGroup,Powerup,EffectOfPowerup,Duration,DurationWithSet,RouteNumber
+1,2859b3,Tiny Taj Town,100,50,125,3,60,"""Not as grand, but at least it’s yours.""",Humble Beginnings,Speed Boost I,Increase 20% speed in battle,15,30,7
+2,2859b3,Pyramid of Poor Life Choices,150,70,175,3,90,"""Built on bad decisions.""",Humble Beginnings,Speed Boost I,Increase 20% speed in battle,15,30,12
+3,2859b3,Little Great Wall,200,80,200,3,120,"""It’s… kinda defensive.""",Humble Beginnings,Speed Boost I,Increase 20% speed in battle,15,30,17
+4,50cbd3,Santorini but Soggy,250,90,225,3,150,"""Beautiful, but always slightly underwater.""",Fisherfolk’s Coast,Damage Reduction I,Take 20% less damage in battle,20,40,1
+5,50cbd4,Maldives on a Budget,300,100,250,3,180,"""The ocean view is mostly seaweed.""",Fisherfolk’s Coast,Damage Reduction I,Take 20% less damage in battle,20,40,20
+6,50cbd5,Niagara Nope Falls,350,120,300,3,210,"""The water pressure is weak, just like your wallet.""",Fisherfolk’s Coast,Damage Reduction I,Take 20% less damage in battle,20,40,27
+7,6bd49d,Dubai Discount District,400,150,375,3,240,"""Everything looks rich… until you check your bank.""",Merchant’s Mischief,Damage Boost I,Deal 30% extra damage in battle,15,30,2
+8,6bd49d,Bali Bazaar,500,180,450,3,300,"""Where haggling is a survival skill.""",Merchant’s Mischief,Damage Boost I,Deal 30% extra damage in battle,15,30,10
+9,6bd49d,The Grand Bazaar Blunder,600,250,625,3,360,"""You came for one thing, left with ten.""",Merchant’s Mischief,Damage Boost I,Deal 30% extra damage in battle,15,30,19
+10,fcde9c,Macho Machu Picchu,450,170,425,3,270,"""Only the strongest survive the stairs.""",The Warrior’s Walk,Extra Health I,Get extra 30 HP  in battle,60,60,3
+11,fcde9c,Gladiator’s Gas Station,750,320,800,3,450,"""Fill up before your next fight.""",The Warrior’s Walk,Extra Health I,Get extra 30 HP  in battle,60,60,14
+12,fcde9c,Viking Vegas,800,350,875,3,480,"""What happens here… usually involves axes.""",The Warrior’s Walk,Extra Health I,Get extra 30 HP  in battle,60,60,24
+13,ffa23a,The Royal Broke Bridge,550,200,500,3,330,"""Even kings can’t afford the tolls.""",Noble Nonsense,Speed Boost I,Increase 20% speed in battle,15,30,4
+14,ffa23a,Château Overdraft,600,250,625,3,360,"""Fancy on the outside, financially ruined inside.""",Noble Nonsense,Speed Boost I,Increase 20% speed in battle,15,30,8
+15,ffa23a,Sphinx’s Secret Debt,1000,450,1125,3,600,"""Riddle me this: where did all my gold go?""",Noble Nonsense,Speed Boost I,Increase 20% speed in battle,15,30,26
+16,f0746e,Leaning Tower of Late Rent,950,420,1050,3,570,"""Bills keep stacking, just like the floors.""",Throne’s Edge,Damage Reduction II,Take 30% less damage in battle,20,40,5
+17,f0746e,The Hidden Kingdom of Fees,1200,550,1375,3,720,"""Every step costs extra.""",Throne’s Edge,Damage Reduction II,Take 30% less damage in battle,20,40,15
+18,f0746e,Forbidden-ish City,1500,600,1500,3,900,"""Not actually forbidden, just expensive.""",Throne’s Edge,Damage Reduction II,Take 30% less damage in battle,20,40,23
+19,dc3977,Tokyo Traffic Jam,1700,680,1700,4,1020,"""The only thing moving is your stress level.""",The Capital,Damage Boost II,Deal 40% extra damage,25,50,6
+20,dc3978,Mount Everest of Debt,1800,700,1750,4,1080,"""The higher you go, the worse it gets.""",The Capital,Extra Health II,Get extra 40 HP  in battle,60,60,11
+21,dc3979,The Louvre but Empty,1900,750,1875,4,1140,"""Everything valuable was sold to pay rent.""",The Capital,Damage Reduction II,Take 40% less damage,25,50,18
+22,dc3980,The Sahara Tollway,2000,800,2000,4,1200,"""You thought sand was free? Think again""",The Capital,Speed Boost II,Increase 30% speed in battle,25,50,22
+23,851e77,Golden Pyramids of Bankruptcy,2200,850,2125,5,1320,"""A symbol of wealth… that you don’t have.""",The Ultimate Estates,Damage Boost III,Deal 50% extra damage,30,60,9
+24,851e78,The Kremlin’s Last Coin,2300,900,2250,5,1380,"""One wrong move, and it’s all over.""",The Ultimate Estates,Damage Reduction III,Take 40% less damage,30,60,13
+25,851e79,The Buckingham Bill Collector,2400,950,2375,5,1440,"""Royalty comes at a price.""",The Ultimate Estates,Extra Health III,Get extra 50 HP  in battle,60,60,16
+26,851e80,Statue of Endless Taxes,2500,1000,2500,5,1500,"""Freedom isn’t free, actually""",The Ultimate Estates,Speed Boost III,Increase 40% speed in battle,30,50,20
+27,851e81,The Final Castle of Regret,2500,1000,2500,5,1500,"""Welcome home. You can’t afford it.""",The Ultimate Estates,God Mode,Take 100% less damage,15,30,25
